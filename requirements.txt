@@ -1,0 +1,12 @@
+python-dotenv
+Tensorflow
+torch
+torchvision
+torchaudio
+opencv-python
+numpy
+requests
+ultralytics 
+opencv-python 
+numpy
+watchdog
